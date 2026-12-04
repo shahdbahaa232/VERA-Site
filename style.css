@@ -1089,28 +1089,28 @@ img {
     }
 
     #home h2 {
-        max-width: 58%;
+        max-width: 52%;
         font-size: clamp(38px, 5vw, 52px);
     }
 
     #home p {
-        max-width: 55%;
+        max-width: 50%;
         font-size: 16px;
     }
 
     #home::before {
-        width: 44%;
-        height: 82%;
-        right: 1%;
-        bottom: 0;
+        width: 43%;
+        height: 88%;
+        right: 3%;
+        bottom: 4%;
         opacity: 1;
         background-position: center bottom;
     }
 
     #home::after {
-        top: 50%;
-        right: 6%;
-        font-size: 40vw;
+        top: 47%;
+        right: 12%;
+        font-size: 37vw;
         opacity: 0.95;
     }
 
@@ -1234,18 +1234,18 @@ img {
     }
 
     #home::before {
-        width: 34%;
-        height: 72%;
-        right: 0;
-        bottom: 16%;
+        width: 40%;
+        height: 78%;
+        right: 1%;
+        bottom: 12%;
         opacity: 1;
         background-position: center bottom;
     }
 
     #home::after {
         top: 44%;
-        right: 13%;
-        font-size: 54vw;
+        right: 7%;
+        font-size: 35vw;
         opacity: 0.95;
     }
 
