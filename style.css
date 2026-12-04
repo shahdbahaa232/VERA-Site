@@ -1089,28 +1089,28 @@ img {
     }
 
     #home h2 {
-        max-width: 52%;
+        max-width: 50%;
         font-size: clamp(38px, 5vw, 52px);
     }
 
     #home p {
-        max-width: 50%;
+        max-width: 48%;
         font-size: 16px;
     }
 
     #home::before {
-        width: 43%;
-        height: 88%;
-        right: 3%;
-        bottom: 4%;
+        width: 44%;
+        height: 90%;
+        right: 2%;
+        bottom: 5%;
         opacity: 1;
         background-position: center bottom;
     }
 
     #home::after {
-        top: 47%;
-        right: 12%;
-        font-size: 37vw;
+        top: 48%;
+        right: 7%;
+        font-size: 50vw;
         opacity: 0.95;
     }
 
@@ -1210,23 +1210,23 @@ img {
     }
 
     #home h2 {
-        width: 50%;
-        max-width: 50%;
+        width: 48%;
+        max-width: 48%;
         font-size: clamp(28px, 7.2vw, 40px);
         line-height: 1.35;
         margin-bottom: 16px;
     }
 
     #home p {
-        width: 48%;
-        max-width: 48%;
+        width: 46%;
+        max-width: 46%;
         font-size: 13px;
         line-height: 1.9;
         margin-bottom: 20px;
     }
 
     #home a {
-        max-width: 50%;
+        max-width: 48%;
         padding: 11px 14px;
         font-size: 12px;
         text-align: center;
@@ -1234,18 +1234,18 @@ img {
     }
 
     #home::before {
-        width: 40%;
-        height: 78%;
-        right: 1%;
-        bottom: 12%;
+        width: 46%;
+        height: 90%;
+        right: 0;
+        bottom: 5%;
         opacity: 1;
         background-position: center bottom;
     }
 
     #home::after {
-        top: 44%;
-        right: 7%;
-        font-size: 35vw;
+        top: 52%;
+        right: 4%;
+        font-size: 54vw;
         opacity: 0.95;
     }
 
