@@ -28,12 +28,10 @@ themeButton.addEventListener("click", function () {
 
 });
 
-
-// Responsive Navigation Menu
-
-const navToggle = document.getElementById("nav-toggle");
 const mainNav = document.getElementById("main-nav");
+const navToggle = document.getElementById("nav-toggle");
 
+// Open and close menu
 navToggle.addEventListener("click", function () {
 
     mainNav.classList.toggle("active");
@@ -41,7 +39,6 @@ navToggle.addEventListener("click", function () {
     const isOpen = mainNav.classList.contains("active");
 
     navToggle.setAttribute("aria-expanded", isOpen);
-
     navToggle.setAttribute(
         "aria-label",
         isOpen ? "Close navigation menu" : "Open navigation menu"
@@ -53,8 +50,7 @@ navToggle.addEventListener("click", function () {
 
 });
 
-// Close menu after clicking a navigation link
-
+// Close menu after clicking a link
 mainNav.querySelectorAll("a").forEach(function (link) {
 
     link.addEventListener("click", function () {
@@ -62,7 +58,6 @@ mainNav.querySelectorAll("a").forEach(function (link) {
         mainNav.classList.remove("active");
 
         navToggle.setAttribute("aria-expanded", "false");
-
         navToggle.setAttribute("aria-label", "Open navigation menu");
 
         navToggle.innerHTML =

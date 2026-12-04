@@ -911,8 +911,11 @@ footer p {
     justify-content: center;
 }
 
-/*  RESPONSIVE DESIGN */
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
 
+/* General */
 
 section {
     padding: clamp(56px, 8vw, 100px) clamp(20px, 8vw, 8%);
@@ -1100,29 +1103,14 @@ img {
         font-size: 16px;
     }
 
-    @media (max-width: 1000px) and (min-width: 651px) {
     #home::before {
-        width: 38%;
-        height: 75%;
-        right: 1%;
+        width: 48%;
+        height: 82%;
+        right: -1%;
         bottom: 0;
         opacity: 1;
-        background-size: contain;
         background-position: center bottom;
     }
-}
-@media (max-width: 650px) {
-    #home::before {
-        width: 43%;
-        height: 52%;
-        right: 0;
-        bottom: 0;
-        opacity: 1;
-        background-size: contain;
-        background-repeat: no-repeat;
-        background-position: center bottom;
-    }
-}
 
     #home::after {
         top: 55%;
