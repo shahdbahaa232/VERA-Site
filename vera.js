@@ -27,3 +27,47 @@ themeButton.addEventListener("click", function () {
     }
 
 });
+
+
+// Responsive Navigation Menu
+
+const navToggle = document.getElementById("nav-toggle");
+const mainNav = document.getElementById("main-nav");
+
+navToggle.addEventListener("click", function () {
+
+    mainNav.classList.toggle("active");
+
+    const isOpen = mainNav.classList.contains("active");
+
+    navToggle.setAttribute("aria-expanded", isOpen);
+
+    navToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    navToggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
+        : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+
+});
+
+// Close menu after clicking a navigation link
+
+mainNav.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        mainNav.classList.remove("active");
+
+        navToggle.setAttribute("aria-expanded", "false");
+
+        navToggle.setAttribute("aria-label", "Open navigation menu");
+
+        navToggle.innerHTML =
+            '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+
+    });
+
+});
