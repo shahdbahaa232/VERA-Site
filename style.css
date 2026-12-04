@@ -512,7 +512,6 @@ body.dark-mode .founder-card h3 {
 }
 
 #clients li {
-    /* background: var(--white); */
     background-color: #e3e3e3;
     border-radius: 14px;
     padding: 30px 15px;
@@ -911,11 +910,8 @@ footer p {
     justify-content: center;
 }
 
-/* ================================
-   RESPONSIVE DESIGN
-================================ */
+/* RESPONSIVE DESIGN */
 
-/* General */
 
 section {
     padding: clamp(56px, 8vw, 100px) clamp(20px, 8vw, 8%);
@@ -1005,9 +1001,7 @@ img {
     object-fit: contain;
 }
 
-/* ================================
-   TABLETS
-================================ */
+/*TABLETS */
 
 @media (max-width: 1000px) {
 
@@ -1164,9 +1158,7 @@ img {
 
 }
 
-/* ================================
-   MOBILE PHONES
-================================ */
+/* MOBILE PHONES */
 
 @media (max-width: 650px) {
 
@@ -1208,7 +1200,6 @@ img {
         font-size: 14px;
     }
 
-    /* Hero */
     /* Hero */
 
     #home {
@@ -1393,9 +1384,7 @@ img {
 
 }
 
-/* ================================
-   SMALL PHONES
-================================ */
+/*SMALL PHONES */
 
 @media (max-width: 380px) {
 
@@ -1440,19 +1429,17 @@ img {
 
 }
 
-/* ================================
-   REDUCED MOTION
-================================ */
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
 
     *,
     *::before,
     *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
+        scroll-behavior: auto;
+        animation-duration: 0.01ms;
+        animation-iteration-count: 1;
+        transition-duration: 0.01ms;
     }
 
 }
