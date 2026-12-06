@@ -69,7 +69,7 @@ const backToTopButton = document.getElementById("back-to-top");
 // Show the button after scrolling down
 window.addEventListener("scroll", function () {
 
-    if (window.scrollY > 500) {
+    if (window.scrollY > 700) {
         backToTopButton.classList.add("show");
     } else {
         backToTopButton.classList.remove("show");
