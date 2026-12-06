@@ -638,7 +638,6 @@ body.dark-mode .founder-card h3 {
     margin-left: auto;
 }
 
-/* Results section */
 #results {
     background: var(--dark-gray);
     color: var(--white);
@@ -764,6 +763,28 @@ body.dark-mode #results {
     }
 }
 
+footer {
+    width: 100%;
+    margin: 0;
+    padding: 45px 20px;
+    box-sizing: border-box;
+
+    background: #242329;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+footer h3 {
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+    color: var(--orange);
+}
+
+footer p {
+    font-size: 14px;
+    color: #D9D8DC;
+}
 
 /* dark mode */
 
@@ -870,28 +891,6 @@ body.dark-mode hr {
     transform: translateY(-3px);
 }
 
-footer {
-    width: 100%;
-    margin: 0;
-    padding: 45px 20px;
-    box-sizing: border-box;
-
-    background: #242329;
-    color: #FFFFFF;
-    text-align: center;
-}
-
-footer h3 {
-    font-size: 38px;
-    letter-spacing: 5px;
-    margin-bottom: 10px;
-    color: var(--orange);
-}
-
-footer p {
-    font-size: 14px;
-    color: #D9D8DC;
-}
 
 /* Back to top button */
 

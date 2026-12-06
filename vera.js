@@ -29,6 +29,8 @@ themeButton.addEventListener("click", function () {
 
 });
 
+// menu
+
 const mainNav = document.getElementById("main-nav");
 const navToggle = document.getElementById("nav-toggle");
 
@@ -64,9 +66,10 @@ mainNav.querySelectorAll("a").forEach(function (link) {
     });
 
 });
-const backToTopButton = document.getElementById("back-to-top");
 
-// Show the button after scrolling down
+// button back
+
+const backToTopButton = document.getElementById("back-to-top");
 window.addEventListener("scroll", function () {
 
     if (window.scrollY > 700) {
