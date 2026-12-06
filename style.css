@@ -1040,7 +1040,6 @@ img {
 
 @media (max-width: 1000px) {
 
-    /* Navbar */
 
     header {
         flex-wrap: nowrap;
@@ -1113,9 +1112,6 @@ img {
         background: #39373F;
     }
 
-    /* Hero */
-
-    /* Hero */
 
     #home {
         min-height: 650px;
@@ -1138,16 +1134,16 @@ img {
     #home::before {
         width: 38%;
         height: 90%;
-        right: 1%;
-        bottom: 6%;
+        right: 0;
+        bottom: 12%;
         opacity: 1;
         background-position: center bottom;
     }
 
     #home::after {
-        top: 46%;
-        right: 4%;
-        font-size: 55vw;
+        top: 48%;
+        right: 6%;
+        font-size: 50vw;
         opacity: 0.95;
     }
 
@@ -1156,13 +1152,10 @@ img {
         font-size: 15px;
     }
 
-    /* Services */
-
     #services {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    /* Results */
 
     #results {
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1173,7 +1166,6 @@ img {
         padding: 24px 12px;
     }
 
-    /* Contact */
 
     #contact ul {
         display: grid;
@@ -1203,8 +1195,6 @@ img {
         padding: 55px 5%;
         scroll-margin-top: 90px;
     }
-
-    /* Navbar */
 
     header {
         padding: 12px 5%;
@@ -1236,8 +1226,6 @@ img {
     nav a {
         font-size: 14px;
     }
-
-    /* Hero */
 
     #home {
         min-height: 480px;
@@ -1273,14 +1261,14 @@ img {
     #home::before {
         width: 44%;
         height: 90%;
-        right: 0;
-        bottom: 10%;
+        right: 1.5%;
+        bottom: 29%;
         opacity: 1;
         background-position: center bottom;
     }
 
     #home::after {
-        top: 50%;
+        top: 40%;
         right: 8%;
         font-size: 64vw;
         opacity: 0.95;
@@ -1300,7 +1288,6 @@ img {
         font-size: 14px;
     }
 
-    /* Services */
 
     #services {
         grid-template-columns: 1fr;
@@ -1316,7 +1303,6 @@ img {
         font-size: 19px;
     }
 
-    /* Clients */
 
     #clients ul {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1338,8 +1324,6 @@ img {
         font-size: 13px;
     }
 
-    /* Founder */
-
     .founder-card {
         padding: 24px 18px;
     }
@@ -1348,7 +1332,6 @@ img {
         width: min(100%, 240px);
     }
 
-    /* Profile */
 
     .profile-card {
         width: 100%;
@@ -1360,7 +1343,6 @@ img {
         font-size: 24px;
     }
 
-    /* Results */
 
     #results {
         grid-template-columns: 1fr;
@@ -1379,7 +1361,6 @@ img {
         font-size: 32px;
     }
 
-    /* Contact - Two Cards Per Row */
 
     #contact ul {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1409,7 +1390,6 @@ img {
         font-size: 19px;
     }
 
-    /* Footer */
 
     footer h3 {
         font-size: 32px;
@@ -1417,51 +1397,6 @@ img {
 
     hr {
         margin: 0 5%;
-    }
-
-}
-
-/*SMALL PHONES */
-
-@media (max-width: 380px) {
-
-    header {
-        gap: 7px;
-    }
-
-    .logo img {
-        height: 32px;
-    }
-
-    #theme-toggle {
-        padding: 7px 9px;
-        font-size: 11px;
-    }
-
-    .menu-toggle {
-        width: 34px;
-        height: 34px;
-    }
-
-    #home {
-        min-height: 450px;
-    }
-
-    #home h2 {
-        font-size: 26px;
-    }
-
-    #home p {
-        font-size: 12px;
-    }
-
-    #home a {
-        font-size: 11px;
-        padding: 10px 11px;
-    }
-
-    #contact li a {
-        font-size: 12px;
     }
 
 }
