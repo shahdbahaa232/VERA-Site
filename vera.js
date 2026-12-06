@@ -32,7 +32,6 @@ themeButton.addEventListener("click", function () {
 const mainNav = document.getElementById("main-nav");
 const navToggle = document.getElementById("nav-toggle");
 
-// Open and close menu
 navToggle.addEventListener("click", function () {
 
     mainNav.classList.toggle("active");
@@ -50,8 +49,6 @@ navToggle.addEventListener("click", function () {
         : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
 
 });
-
-// Close menu after clicking a link
 mainNav.querySelectorAll("a").forEach(function (link) {
 
     link.addEventListener("click", function () {
@@ -64,6 +61,26 @@ mainNav.querySelectorAll("a").forEach(function (link) {
         navToggle.innerHTML =
             '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
 
+    });
+
+});
+const backToTopButton = document.getElementById("back-to-top");
+
+// Show the button after scrolling down
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 500) {
+        backToTopButton.classList.add("show");
+    } else {
+        backToTopButton.classList.remove("show");
+    }
+
+});
+backToTopButton.addEventListener("click", function () {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
     });
 
 });
