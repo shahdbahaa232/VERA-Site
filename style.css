@@ -875,22 +875,36 @@ body.dark-mode hr {
 
 
 #theme-toggle {
-    background: var(--orange);
-    color: white;
-    border: none;
-    padding: 10px 16px;
-    border-radius: 8px;
-    font-size: 15px;
-    font-weight: 600;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--orange);
+    border: 2px solid var(--orange);
+    font-size: 20px;
     cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
     transition: 0.3s;
 }
 
 #theme-toggle:hover {
-    background: var(--dark-orange);
-    transform: translateY(-3px);
+    background: var(--orange);
+    color: var(--white);
+    transform: rotate(-12deg);
 }
 
+body.dark-mode #theme-toggle {
+    background: #242329;
+    color: var(--orange);
+}
+
+body.dark-mode #theme-toggle:hover {
+    background: var(--orange);
+    color: var(--white);
+}
 
 /* Back to top button */
 
@@ -1207,8 +1221,9 @@ img {
     }
 
     #theme-toggle {
-        padding: 8px 11px;
-        font-size: 12px;
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
     }
 
     .menu-toggle {

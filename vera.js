@@ -3,29 +3,37 @@
 
 const themeButton = document.getElementById("theme-toggle");
 
+function updateThemeIcon() {
+    const isDark = document.body.classList.contains("dark-mode");
+
+    themeButton.innerHTML = isDark
+        ? '<i class="fa-solid fa-sun" aria-hidden="true"></i>'
+        : '<i class="fa-solid fa-moon" aria-hidden="true"></i>';
+
+    themeButton.setAttribute(
+        "aria-label",
+        isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+}
 
 const savedTheme = localStorage.getItem("vera-theme");
 
 if (savedTheme === "dark") {
     document.body.classList.add("dark-mode");
-    themeButton.textContent = " Light Mode";
 }
+
+updateThemeIcon();
 
 themeButton.addEventListener("click", function () {
 
     document.body.classList.toggle("dark-mode");
 
-    if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem(
+        "vera-theme",
+        document.body.classList.contains("dark-mode") ? "dark" : "light"
+    );
 
-        localStorage.setItem("vera-theme", "dark");
-        themeButton.textContent = "Light Mode";
-
-    } else {
-
-        localStorage.setItem("vera-theme", "light");
-        themeButton.textContent = "Dark Mode";
-
-    }
+    updateThemeIcon();
 
 });
 
