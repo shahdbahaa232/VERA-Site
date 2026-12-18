@@ -890,13 +890,13 @@ body.dark-mode {
     --light-gray: #C5C3CA;
     --text: #F4F3F0;
 
-    background: #18171C;
+    background: #0e0e10;
     color: var(--text);
 }
 
 
 body.dark-mode header {
-    background: rgba(24, 23, 28, 0.96);
+    background: #0e0e10;
 }
 
 body.dark-mode .logo-light {
