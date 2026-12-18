@@ -515,10 +515,10 @@ body.dark-mode .founder-card h3 {
 }
 
 
-
 #clients {
     background: transparent;
     text-align: center;
+    overflow: hidden;
 }
 
 #clients>p {
@@ -526,11 +526,20 @@ body.dark-mode .founder-card h3 {
     margin: 0 auto 40px;
 }
 
-#clients ul {
+.clients-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+#clients ul.clients-track {
     list-style: none;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    flex-wrap: nowrap;
     gap: 25px;
+    width: max-content;
+    padding: 10px 0;
+    margin: 0;
+    animation: clientsMove 30s linear infinite;
 }
 
 #clients li {
@@ -544,7 +553,12 @@ body.dark-mode .founder-card h3 {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     text-align: center;
+
+    width: 260px;
+    min-width: 260px;
+    flex-shrink: 0;
 }
 
 #clients li:hover {
@@ -571,8 +585,52 @@ body.dark-mode .founder-card h3 {
     font-size: 18px;
 }
 
-#clients li a:hover {
+#clients li a {
+    text-decoration: none;
+}
+
+#clients li a:hover h3 {
     color: var(--orange);
+}
+
+/* Infinite Animation */
+@keyframes clientsMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-50% - 12.5px));
+    }
+}
+
+/* Pause on Hover */
+.clients-slider:hover .clients-track {
+    animation-play-state: paused;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    #clients li {
+        width: 220px;
+        min-width: 220px;
+    }
+
+    #clients li img {
+        width: 130px;
+        height: 130px;
+    }
+
+    #clients ul.clients-track {
+        animation-duration: 25s;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    #clients ul.clients-track {
+        animation: none;
+    }
 }
 
 
