@@ -217,6 +217,7 @@ hr {
     margin: 0 8%;
 }
 
+/* home section */
 
 #home {
     min-height: 88vh;
@@ -349,6 +350,7 @@ hr {
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
 }
 
+/* about */
 
 #about {
     background: transparent;
@@ -383,6 +385,8 @@ hr {
     border-radius: 0 8px 8px 0;
 }
 
+/* founder */
+
 #founder {
     text-align: center;
 }
@@ -413,7 +417,6 @@ hr {
 }
 
 
-
 */ .founder-card h3 {
     margin-bottom: 12px;
     color: var(--dark-gray);
@@ -426,16 +429,7 @@ hr {
     line-height: 1.8;
 }
 
-body.dark-mode .founder-card {
-    background: #242329;
-    border-color: #39373f;
-    border-bottom-color: var(--orange);
-}
-
-body.dark-mode .founder-card h3 {
-    color: var(--dark-gray);
-}
-
+/* services */
 
 #services {
     display: grid;
@@ -514,6 +508,7 @@ body.dark-mode .founder-card h3 {
     font-size: 15px;
 }
 
+/* clients */
 
 #clients {
     background: transparent;
@@ -593,7 +588,7 @@ body.dark-mode .founder-card h3 {
     color: var(--orange);
 }
 
-/* Infinite Animation */
+/* Animation */
 @keyframes clientsMove {
     from {
         transform: translateX(0);
@@ -609,35 +604,12 @@ body.dark-mode .founder-card h3 {
     animation-play-state: paused;
 }
 
-/* Mobile */
-@media (max-width: 768px) {
-    #clients li {
-        width: 220px;
-        min-width: 220px;
-    }
 
-    #clients li img {
-        width: 130px;
-        height: 130px;
-    }
-
-    #clients ul.clients-track {
-        animation-duration: 25s;
-    }
-}
-
-/* Accessibility */
-@media (prefers-reduced-motion: reduce) {
-    #clients ul.clients-track {
-        animation: none;
-    }
-}
-
+/* profile */
 
 #work>h2 {
     text-align: center;
 }
-
 
 .profile-card {
     display: block;
@@ -701,6 +673,8 @@ body.dark-mode .founder-card h3 {
     font-weight: 700;
 }
 
+/* services */
+
 #services>h2,
 #work>h2 {
     width: 100%;
@@ -717,6 +691,8 @@ body.dark-mode .founder-card h3 {
     margin-right: auto;
     margin-left: auto;
 }
+
+/* results */
 
 #results {
     background: var(--dark-gray);
@@ -763,6 +739,7 @@ body.dark-mode .founder-card h3 {
     font-weight: 800;
 }
 
+/* contact us */
 
 #contact {
     background: transparent;
@@ -838,6 +815,8 @@ body.dark-mode .founder-card h3 {
         transform: translateY(0);
     }
 }
+
+/* footer */
 
 footer {
     width: 100%;
@@ -940,6 +919,16 @@ body.dark-mode #contact {
     background: transparent;
 }
 
+body.dark-mode .founder-card {
+    background: #242329;
+    border-color: #39373f;
+    border-bottom-color: var(--orange);
+}
+
+body.dark-mode .founder-card h3 {
+    color: var(--dark-gray);
+}
+
 body.dark-mode #services article,
 body.dark-mode #clients li,
 body.dark-mode #work article,
@@ -996,7 +985,6 @@ body.dark-mode #theme-toggle:hover {
     background: var(--orange);
     color: var(--white);
 }
-
 
 /* Mobile Menu Button */
 
@@ -1365,26 +1353,28 @@ img {
         font-size: 19px;
     }
 
-
-    #clients ul {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-
     #clients li {
-        min-width: 0;
-        padding: 18px 8px;
+        width: 220px;
+        min-width: 220px;
     }
 
     #clients li img {
-        width: min(100%, 110px);
-        height: 110px;
+        width: 130px;
+        height: 130px;
     }
 
-    #clients li h3 {
-        overflow-wrap: anywhere;
-        font-size: 13px;
+    #clients ul.clients-track {
+        animation-duration: 25s;
     }
+
+
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+        #clients ul.clients-track {
+            animation: none;
+        }
+    }
+
 
     .founder-card {
         padding: 24px 18px;
